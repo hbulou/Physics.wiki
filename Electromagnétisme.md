@@ -1,4 +1,10 @@
 
+<img width="724" height="428" alt="image" src="https://github.com/user-attachments/assets/cefa550c-749d-4643-9aec-8266ac9b75c6" />
+<img width="539" height="386" alt="image" src="https://github.com/user-attachments/assets/0cfc082b-a72d-439f-a05b-9c5bba75cf21" />
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/c373a4f8-3b38-4b62-91e5-8491f22dcbb5" />
+
+
+
 # La loi de Gauss
 
 <img width="628" height="620" alt="image" src="https://github.com/user-attachments/assets/ae098b19-1451-4ee9-bac8-5e2fbed1909d" />
