@@ -1,4 +1,7 @@
 
+<img width="1143" height="2048" alt="image" src="https://github.com/user-attachments/assets/fc5f026b-15a7-46be-ab95-be253767d615" />
+
+
 <img width="768" height="1376" alt="image" src="https://github.com/user-attachments/assets/47390ef6-31e5-4058-a008-5a0f4dd52396" />
 
 # Expérience de Franck-Hertz
