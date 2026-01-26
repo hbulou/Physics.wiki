@@ -1,3 +1,6 @@
+
+<img width="768" height="1376" alt="image" src="https://github.com/user-attachments/assets/47390ef6-31e5-4058-a008-5a0f4dd52396" />
+
 # Expérience de Franck-Hertz
 
 L'expérience de Franck-Hertz, réalisée par James Franck et Gustav Hertz en 1914, est une expérience fondamentale qui a permis de vérifier l'existence de niveaux d'énergie discrets (quantifiés) dans les atomes. Elle a joué un rôle crucial dans l'établissement de la validité de la théorie quantique et du modèle atomique de Bohr.
